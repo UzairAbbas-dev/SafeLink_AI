@@ -56,3 +56,5 @@ desktop.ini
 # Notebook Checkpoints & Raw Data
 notebook/.ipynb_checkpoints
 *.tmp
+
+.vercel

@@ -1,8 +1,18 @@
 # SafeLink AI — Intelligent URL Safety & Phishing Detection Platform
 
+**Live Production Deployment**: [https://safe-link-ai-lake.vercel.app/](https://safe-link-ai-lake.vercel.app/)
+
 SafeLink AI is an enterprise-grade URL security platform and RESTful API that detects malicious websites, zero-day phishing attempts, and deceptive web pages using a trained Gradient Boosting machine learning model.
 
 The platform extracts 30 distinct security vectors from input URLs in real time—including SSL parameters, WHOIS domain telemetry, HTML anchor relationships, iframe redirection tags, and IP address obfuscation—delivering sub-second risk classification with high accuracy.
+
+---
+
+## Live Production Links
+
+- **Web Dashboard**: [https://safe-link-ai-lake.vercel.app/](https://safe-link-ai-lake.vercel.app/)
+- **API Endpoint**: `https://safe-link-ai-lake.vercel.app/api/analyze`
+- **Health Check**: `https://safe-link-ai-lake.vercel.app/api/health`
 
 ---
 
@@ -142,6 +152,13 @@ Analyzes a target URL and returns a full risk breakdown.
 }
 ```
 
+#### Example cURL
+```bash
+curl -X POST https://safe-link-ai-lake.vercel.app/api/analyze \
+  -H "Content-Type: application/json" \
+  -d '{"url": "https://google.com"}'
+```
+
 #### Response Body (`200 OK`)
 ```json
 {
@@ -196,7 +213,7 @@ Health check endpoint.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/SafeLink_AI.git
+   git clone https://github.com/UzairAbbas-dev/SafeLink_AI.git
    cd SafeLink_AI
    ```
 
@@ -230,22 +247,8 @@ This repository is pre-configured for zero-config Vercel Serverless Function dep
 ### Deploying via Vercel CLI
 
 ```bash
-npm install -g vercel
-vercel
+npx vercel --prod
 ```
-
-### Deploying via GitHub Integration
-
-1. Push this repository to GitHub:
-   ```bash
-   git add .
-   git commit -m "Initial commit: SafeLink AI Production Release"
-   git push origin main
-   ```
-2. Log in to [Vercel](https://vercel.com).
-3. Click **Add New Project** and import your GitHub repository.
-4. Keep all default build settings (`vercel.json` handles WSGI configuration automatically).
-5. Click **Deploy**.
 
 ---
 

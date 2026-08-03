@@ -1,6 +1,8 @@
 # SafeLink AI — Intelligent URL Safety & Phishing Detection Platform
 
 **Live Production Deployment**: [https://safe-link-ai-lake.vercel.app/](https://safe-link-ai-lake.vercel.app/)
+<img width="1856" height="1129" alt="image" src="https://github.com/user-attachments/assets/6a594216-7a8c-4766-92d7-64a3ffdda6b0" />
+
 
 SafeLink AI is an enterprise-grade URL security platform and RESTful API that detects malicious websites, zero-day phishing attempts, and deceptive web pages using a trained Gradient Boosting machine learning model.
 
